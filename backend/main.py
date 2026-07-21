@@ -73,6 +73,8 @@ from loan_recommendation.bank_sync.scheduler import start_scheduler
 from loan_recommendation.bank_management.routes import router as bank_management_router
 from loan_recommendation.bank_management.loan_policy.routes import router as loan_policy_router
 from loan_recommendation.agent_commands.routes import (
+import utils.transport
+import utils.session
     global_router as agent_commands_global_router,
     bank_router as agent_commands_bank_router,
 )
